@@ -1,0 +1,30 @@
+# Large genomic files - never push
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.vcf
+*.vcf.gz
+*.bed
+*.fa
+*.fasta
+*.fna
+*.gtf
+*.gz
+*.map
+
+# Results with real data
+results/quant/
+results/real_data/
+
+# Nextflow
+work/
+.nextflow/
+.nextflow.log*
+
+# System
+.DS_Store
+__pycache__/
